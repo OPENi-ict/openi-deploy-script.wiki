@@ -1,4 +1,4 @@
-After running `vagrant up` Piwik can be accessed at `http://dev.openi-ict.eu:8888/piwik`. If this is the first time accessing it you will see the screen below and some additional setup is required.
+After running `vagrant up` Piwik can be accessed at `http://YOUR_IP_HERE:8888/piwik`. If this is the first time accessing it you will see the screen below and some additional setup is required.
 
 ![](https://github.com/OPENi-ict/openi-dev-env/blob/master/docs/images/Piwik%201.png)
 
